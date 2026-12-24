@@ -5,7 +5,7 @@ export type ButtonVariant = "primary" | "secondary" | "ghost" | "danger";
 export type ButtonSize = "sm" | "md";
 
 export interface ButtonProps extends Omit<ButtonHTMLAttributes<HTMLButtonElement>, "type"> {
-	/** One `primary` per view (DESIGN 1.3); default `secondary`. */
+	/** One `primary` per view; default `secondary`. */
 	readonly variant?: ButtonVariant;
 	/** `sm` is 24px high, `md` 32px; default `md`. */
 	readonly size?: ButtonSize;
@@ -63,7 +63,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button
 
 export interface IconButtonProps extends Omit<ButtonProps, "iconOnly" | "icon" | "children"> {
 	readonly icon: ReactNode;
-	/** Accessible name; icon-only buttons always need one (DESIGN 5). */
+	/** Accessible name; icon-only buttons always need one. */
 	readonly label: string;
 }
 

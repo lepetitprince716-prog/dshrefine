@@ -1,6 +1,6 @@
 // The placeholder that stands in for the main conversation while the split is open, and the
 // hook that follows its box. Panes live in a root-scoped overlay entry over this box, because
-// the `main.conversation` entry remounts on every main-Session change (spike finding 1).
+// the `main.conversation` entry remounts on every main-Session change.
 import { createElement, useCallback, useLayoutEffect, useState, useSyncExternalStore } from "react";
 import type { Rect } from "../layout/geometry.ts";
 

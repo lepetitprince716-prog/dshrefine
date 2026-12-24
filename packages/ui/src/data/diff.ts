@@ -1,9 +1,8 @@
 import { diffSequences } from "./myers.ts";
 
 /**
- * Line-level diff of two whole file texts. The host sends `{original, modified}` (from
- * `@rail/git` `gitDiffFile`), so the browser computes hunks itself. Sides follow the review
- * library: `base` is the original text, `worktree` the modified one.
+ * Line-level diff of two whole file texts. The host sends `{original, modified}`,
+ * so the browser computes hunks itself. `base` is the original text, `worktree` the modified one.
  */
 
 export type LineEnding = "" | "\n" | "\r\n";

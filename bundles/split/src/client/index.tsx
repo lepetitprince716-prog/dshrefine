@@ -1,6 +1,6 @@
 // Browser module of @refine/split. While a split is open, a `main.conversation` shadow at
 // priority -1 renders only a placeholder, and a root-scoped `shell.overlay` entry renders the
-// panes over the placeholder's box (docs/remix/dsh-split/spike.md). Sidebar Session rows, the
+// panes over the placeholder's box. Sidebar Session rows, the
 // sidebar's New session button, the header's split button and the pane headers start drags that
 // the overlay's drop surfaces turn into splits.
 import { createOverlayStore, uiCss } from "@refine/ui";

@@ -2,7 +2,7 @@
 // in the host sidebar. Host Session rows are draggable for the host's own reordering and carry the
 // Session id in `text/plain`. A capture-phase `dragstart` stamps the bundle's MIME type next to it,
 // so the drop surfaces claim only these drags and leave text and file drops to their usual targets
-// (YEYEYEYESHIFU/dsh-split-screen audit S6 and yuloop/dsh-web-split, MIT, rewritten).
+// (YEYEYEYESHIFU/dsh-split-screen and yuloop/dsh-web-split, MIT, rewritten).
 import type { Rect } from "../layout/geometry.ts";
 import type { PaneId, SessionId } from "../layout/tree.ts";
 

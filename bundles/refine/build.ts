@@ -1,5 +1,5 @@
-// Build the bundle: the empty host half as Node ESM and the browser module as a
-// __ModuleLoader__ factory. Run from anywhere with `bun bundles/split/build.ts`.
+// Build the bundle: the host half as Node ESM and the browser module as a
+// __ModuleLoader__ factory. Run from anywhere with `bun bundles/refine/build.ts`.
 import { rm } from "node:fs/promises";
 import { join } from "node:path";
 import pkg from "./package.json" with { type: "json" };
@@ -7,7 +7,7 @@ import pkg from "./package.json" with { type: "json" };
 const ROOT = import.meta.dir;
 const DIST = join(ROOT, "dist");
 
-/** The fixed browser module table (docs/notes/dsh-client-api.md section 0.1); the rest is bundled. */
+/** The fixed browser module table; the rest is bundled. */
 const CLIENT_EXTERNALS = [
 	"react",
 	"react/*",

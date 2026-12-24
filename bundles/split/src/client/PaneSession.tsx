@@ -1,7 +1,7 @@
 // One pane's Session: retained in a mount effect under the bundle's own source label, published
 // with the renderer's SessionProvider, and released only after the provider subtree is gone
 // (a released generation throws in `bindingSource`). Never retained during render or inside a
-// `sessions.list` subscriber (lane-c-dsh-internals.md section 2).
+// `sessions.list` subscriber.
 import { Button } from "@refine/ui";
 import { memo, type ReactNode, useEffect, useState } from "react";
 import type {

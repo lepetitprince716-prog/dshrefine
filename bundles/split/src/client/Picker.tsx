@@ -1,6 +1,6 @@
 // The body of a pane without a Session: pick an existing Session or create one in the same
 // directory. A blank Session is created through `sessions.create`, never through the hero
-// picker, which would navigate the main selection (lane-c-dsh-internals.md section 3).
+// picker, which would navigate the main selection.
 import { Button, Icon, TextInput } from "@refine/ui";
 import { type KeyboardEvent, type ReactNode, useMemo, useRef, useState } from "react";
 import type { SessionListState, SessionSummary } from "../dsh-types.d.ts";

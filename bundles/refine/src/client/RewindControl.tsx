@@ -1,6 +1,6 @@
-// Header controls for one conversation: open the rewind dialog, and move a running command to the
-// background. Both act on the exact Session the header belongs to, so a split pane and the main
-// view of the same conversation offer the same actions.
+// Header control for one conversation: open the rewind dialog. It acts on the exact Session the
+// header belongs to, so a split pane and the main view of the same conversation offer the same
+// action.
 import { createOverlayStore, IconButton, OverlayProvider, Spinner, Tooltip } from "@refine/ui";
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";

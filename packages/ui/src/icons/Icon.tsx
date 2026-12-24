@@ -1,5 +1,5 @@
 /**
- * Self-drawn icon set (docs/ui/DESIGN.md section 3): a 16px grid, 1.5px strokes in
+ * Self-drawn icon set: a 16px grid, 1.5px strokes in
  * `currentColor`, round caps and joins. A string is a path `d`; `c` is a circle
  * `[cx, cy, r]`, filled when `fill` is set; `r` is a rect `[x, y, width, height, radius]`.
  */

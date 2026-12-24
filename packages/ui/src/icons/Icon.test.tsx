@@ -7,7 +7,7 @@ const { cleanup, render } = await loadTestingLibrary();
 releaseDomAfterAll(afterAll);
 afterEach(cleanup);
 
-// DESIGN.md section 3, in order.
+// The required set, in order.
 const REQUIRED: readonly IconName[] = [
 	"branch",
 	"folder",
@@ -50,7 +50,7 @@ const REQUIRED: readonly IconName[] = [
 ];
 
 describe("Icon", () => {
-	test("the set is exactly the DESIGN list", () => {
+	test("the set is exactly the required list", () => {
 		expect([...ICON_NAMES]).toEqual([...REQUIRED]);
 	});
 

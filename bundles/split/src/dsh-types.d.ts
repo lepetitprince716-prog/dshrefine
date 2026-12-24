@@ -1,7 +1,7 @@
 // Minimal structural typings for the dsh client services this bundle uses. Derived by hand from
 // the installed @deepseek-ai/* 0.2.1-rc.1 declaration files (dsh-api-session-controller,
 // dsh-api-workspace-controller, dsh-client-ui-workspace, dsh-client-ui-sidebar-right,
-// dsh-client-shortcuts) and the client slot catalog (docs/notes/dsh-client-api.md); only the
+// dsh-client-shortcuts) and the client slot catalog; only the
 // members the bundle calls are listed.
 
 import type { ReactNode } from "react";

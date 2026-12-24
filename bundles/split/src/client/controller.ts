@@ -1,7 +1,7 @@
 // The split controller: the plugin-level store of the layout and every action on it. It talks to
 // the host only through `HostPorts`, so the rules are testable without a browser.
 //
-// Host rules this file encodes (docs/remix/dsh-split/spike.md, lane-c-dsh-internals.md):
+// Host rules this file encodes:
 // - The active pane's Session is the host's main Session: activating a pane calls
 //   `openSession`, which moves the right sidebar to that Session.
 // - A Session is shown in at most one pane (one editor per Session).
