@@ -1,5 +1,5 @@
 // The browser side of the bundle's two Host routes. Every call carries the guard header the Host
-// requires, so a cross-site page cannot trigger a rewind or a detach with a plain form post.
+// requires, so a cross-site page cannot trigger a rewind with a plain form post.
 const HEADER = "x-refine";
 
 async function call<T>(path: string, init: RequestInit): Promise<T> {

@@ -1,6 +1,6 @@
 // Styles of the base, form and container components. Only `--refine-*` aliases from
 // `src/tokens.ts` (plus the local `--rf-tree-level` counter) appear here; no literal colours.
-// Elevated surfaces use an elevation token and never a border at the same time (DESIGN 2).
+// Elevated surfaces use an elevation token and never a border at the same time.
 
 /** Every focusable kit element; they share one keyboard focus ring. */
 const FOCUSABLE = [

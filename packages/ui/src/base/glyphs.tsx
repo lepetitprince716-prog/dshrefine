@@ -1,5 +1,5 @@
 // Private glyphs for kit controls (close, chevron, check, dash). Decorative only; the
-// accessible name always comes from the control. They follow the icon grid of DESIGN 3:
+// accessible name always comes from the control. Same grid as the icons:
 // 16px box, 1.5px stroke, currentColor.
 
 function Glyph({ d, size = 16 }: { readonly d: string; readonly size?: number }) {

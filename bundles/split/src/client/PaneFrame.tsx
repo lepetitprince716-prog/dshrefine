@@ -113,7 +113,7 @@ export interface PaneHeaderProps extends PaneInfoHooks {
 	readonly onZoom: () => void;
 	readonly onClose: () => void;
 	readonly onToggleSidebar: () => void;
-	/** Contributions from other bundles (history and background controls) for this Session. */
+	/** Contributions from other bundles (the rewind control) for this Session. */
 	readonly actions?: ReactNode;
 	readonly t: Translate;
 }

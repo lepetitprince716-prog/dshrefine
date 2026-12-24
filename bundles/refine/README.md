@@ -1,34 +1,32 @@
-# @refine/refine
+# Rewind
 
-Rewind for DeepSeek Harness conversations, plus the guidance that keeps long commands off the turn.
+Continues a DeepSeek Harness conversation from any earlier message, in a new conversation. It also
+asks the agent to run long commands in the background. The package is `@refine/refine`.
 
 ## Rewind
 
-- Client controls:
-  - `conversation.session.header.utilities` — the main conversation header;
-  - `dsh-split.pane.actions` — every split pane header, when the split bundle is loaded.
-- The dialog reads `GET /api/refine/timeline?sessionId=…`, which walks the persisted session and
-  returns up to 60 human messages with their event seq and the prefix to fork at. The prefix ends
-  **before the turn that carried the message**, so the new conversation has no half-closed turn.
-- Picking a message issues `POST /api/refine/rewind {sessionId, atSeq}`. The host cancels a live
-  turn first, then calls the session controller's `fork({sessionId, atSeq})` and returns the new
-  id. The client opens it; the original conversation is untouched.
+Press the rewind button in the conversation header, or in a pane header when the split view is
+installed, and pick a message.
+
+- The dialog reads `GET /api/refine/timeline?sessionId=…`, which returns up to 60 of your messages,
+  newest first, each with the event number to fork at. That point is before the turn that carried the
+  message.
+- Picking a message sends `POST /api/refine/rewind {sessionId, atSeq}`. The host stops a running
+  answer first, then forks the session and returns the new id. The original conversation is
+  untouched.
 - Both routes require the `x-refine: 1` header.
 
 ## Long commands
 
-On load the host half registers one prompt section (`refine-long-commands`, order 1005) that asks
-the agent to start anything slow with `bash`'s `run_in_background` and to keep working against
-`job_output` / `job_list` / `job_kill` instead of holding the turn. It is registered only when the
-composition has both `systemPrompt` and `jobs`, so a deployment without a job runtime never sees
-guidance for tools that are absent.
-
-There is no wrapper: the shipped bash tool already registers every command as a job and returns
-the id at once for background calls. The section changes when the agent chooses that path.
+The plugin registers one prompt section (`refine-long-commands`, order 1005). It asks the agent to
+start slow commands with `bash`'s `run_in_background` and to use `job_output`, `job_list` and
+`job_kill` while they run. The section is added only when the profile has a job runtime.
 
 ## Install
 
+From this directory, after `bun install` at the repository root:
+
 ```sh
 bun build.ts
-dsh plugin --profile <profile> add link:$PWD
+dsh plugin --profile web add link:$PWD
 ```

@@ -34,7 +34,7 @@ const COMPONENTS = [
 ] as const;
 
 describe("base entry point", () => {
-	test("exports every DESIGN section 3 base, form and container component plus the overlay", () => {
+	test("exports every base, form and container component plus the overlay", () => {
 		const exported = base as Record<string, unknown>;
 		const missing = COMPONENTS.filter((name) => exported[name] === undefined);
 		expect(missing).toEqual([]);

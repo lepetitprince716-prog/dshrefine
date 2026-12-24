@@ -1,7 +1,7 @@
 {
 	"name": "@refine/refine",
 	"version": "0.1.0",
-	"description": "Rewind and background control for DeepSeek Harness conversations.",
+	"description": "Rewind for DeepSeek Harness: continue from any earlier message in a new conversation.",
 	"private": true,
 	"type": "module",
 	"license": "MIT",

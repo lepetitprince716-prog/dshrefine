@@ -1,6 +1,6 @@
-// Browser module of @refine/refine: two controls in every conversation header. Rewind forks the
-// conversation at the event before a chosen message; the background control releases a running
-// `bash` call into its job. Both ask the Host, because neither is a client-only operation.
+// Browser module of @refine/refine: one control in every conversation header. Rewind forks the
+// conversation at the event before a chosen message. It asks the Host, because a fork is not a
+// client-only operation.
 import type { ReactNode } from "react";
 import type { ClientContext } from "../dsh-types.d.ts";
 import { NS, registerLocale, type Translate } from "./locale.ts";

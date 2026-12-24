@@ -1,5 +1,5 @@
 /**
- * Semantic aliases over the dsh theme (docs/ui/DESIGN.md section 2). Every value is a host token,
+ * Semantic aliases over the dsh theme. Every value is a host token,
  * a length, or a calc()/color-mix() of host tokens, so light, dark and user skins all follow the
  * host. Only tokens that exist in dsh-client-ui-theme 0.2.1-rc.1 are referenced.
  */
