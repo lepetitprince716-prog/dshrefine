@@ -1,6 +1,6 @@
 {
 	"meta": {
 		"title": "Rewind",
-		"description": "Pick any earlier message and continue from there, or move a running command to the background."
+		"description": "Pick any earlier message and continue from there in a new conversation. The original stays as it is."
 	}
 }
